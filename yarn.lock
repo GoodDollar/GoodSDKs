@@ -2175,7 +2175,7 @@ __metadata:
     typescript: "npm:~5.6.2"
     typescript-eslint: "npm:^8.18.2"
     viem: "npm:^2.22.10"
-    vite: "npm:6.3.5"
+    vite: "npm:6.4.6"
     wagmi: "npm:^2.14.8"
     zod: "npm:^3.24.1"
   languageName: unknown
@@ -9212,7 +9212,7 @@ __metadata:
     prettier: "npm:^3.2.5"
     turbo: "npm:^2.3.3"
     typescript: "npm:5.5.4"
-    vite: "npm:6.3.5"
+    vite: "npm:6.4.6"
   languageName: unknown
   linkType: soft
 
@@ -10946,7 +10946,7 @@ __metadata:
     react-dom: "npm:^18.3.1"
     typescript: "npm:^5.8.2"
     viem: "npm:^2.28.0"
-    vite: "npm:6.3.5"
+    vite: "npm:6.4.6"
     wagmi: "npm:^2.14.8"
   languageName: unknown
   linkType: soft
@@ -10990,7 +10990,7 @@ __metadata:
     tamagui: "npm:^1.125.22"
     typescript: "npm:^5.8.2"
     viem: "npm:^1.21.4"
-    vite: "npm:6.3.5"
+    vite: "npm:6.4.6"
     wagmi: "npm:^1.4.13"
     zod: "npm:^3.24.2"
   languageName: unknown
@@ -11018,7 +11018,7 @@ __metadata:
     typescript: "npm:~5.6.2"
     typescript-eslint: "npm:^8.18.2"
     viem: "npm:^2.22.10"
-    vite: "npm:6.3.5"
+    vite: "npm:6.4.6"
     wagmi: "npm:^2.14.8"
   languageName: unknown
   linkType: soft
@@ -11054,7 +11054,7 @@ __metadata:
     tamagui: "npm:^1.125.22"
     typescript: "npm:^5.8.2"
     viem: "npm:^1.21.4"
-    vite: "npm:6.3.5"
+    vite: "npm:6.4.6"
     wagmi: "npm:^1.4.13"
   languageName: unknown
   linkType: soft
@@ -17754,7 +17754,7 @@ __metadata:
   resolution: "simple-claim-button-example@workspace:apps/demo-webcomponents"
   dependencies:
     "@goodsdks/ui-components": "npm:*"
-    vite: "npm:6.3.5"
+    vite: "npm:6.4.6"
   languageName: unknown
   linkType: soft
 
@@ -19598,9 +19598,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"vite@npm:6.3.5":
-  version: 6.3.5
-  resolution: "vite@npm:6.3.5"
+"vite@npm:6.4.6":
+  version: 6.4.6
+  resolution: "vite@npm:6.4.6"
   dependencies:
     esbuild: "npm:^0.25.0"
     fdir: "npm:^6.4.4"
@@ -19649,7 +19649,7 @@ __metadata:
       optional: true
   bin:
     vite: bin/vite.js
-  checksum: 10c0/df70201659085133abffc6b88dcdb8a57ef35f742a01311fc56a4cfcda6a404202860729cc65a2c401a724f6e25f9ab40ce4339ed4946f550541531ced6fe41c
+  checksum: 10c0/7b548e73b4bea00a0d16e7669f0062e2c8832e410ed70f08bc54b8217becbe837ddd85f9bbf0f49225109f7c0bf32e113407e9c6a63dfb5e1289daf963cf7f28
   languageName: node
   linkType: hard
 
