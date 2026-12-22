@@ -34,14 +34,14 @@
     "tsup": "^9.0.0",
     "typescript": "latest",
     "viem": "latest",
-    "vitest": "^5.0.5"
+    "vitest": "^4.0.18"
   },
   "peerDependencies": {
     "viem": "*"
   },
   "dependencies": {
     "@sfpro/sdk": "^0.1.0",
-    "graphql": "^17.0.2",
+    "graphql": "^16.9.0",
     "graphql-request": "^7.1.2"
   }
 }
