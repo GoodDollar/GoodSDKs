@@ -27,7 +27,7 @@
   ],
   "devDependencies": {
     "@repo/typescript-config": "workspace:*",
-    "tsup": "^9.0.0",
+    "tsup": "^8.3.5",
     "typescript": "latest",
     "viem": "latest",
     "vitest": "5.1.2"

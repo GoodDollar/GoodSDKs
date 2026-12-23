@@ -36,7 +36,7 @@
     "viem": "*"
   },
   "dependencies": {
-    "tsup": "^9.0.0"
+    "tsup": "^8.3.5"
   },
   "keywords": [],
   "author": "",

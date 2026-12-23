@@ -32,6 +32,7 @@
     "wagmi": "latest"
   },
   "peerDependencies": {
+    "react": ">=18.0.0",
     "viem": "*",
     "wagmi": "*"
   },
@@ -43,8 +44,7 @@
     "@goodsdks/streaming-sdk": "*",
     "@tanstack/react-query": "^4.36.1",
     "lz-string": "^1.5.0",
-    "react": "^19.1.1",
-    "tsup": "^9.0.0"
+    "tsup": "^8.4.0"
   },
   "keywords": [],
   "author": "",
